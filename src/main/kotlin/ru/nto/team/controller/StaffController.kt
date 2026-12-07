@@ -1,4 +1,6 @@
-package ru.nto.team
+package ru.nto.team.controller
+
+import ru.nto.team.service.StaffService
 
 import org.springframework.web.bind.annotation.*
 

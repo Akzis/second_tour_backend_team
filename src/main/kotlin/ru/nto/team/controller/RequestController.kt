@@ -1,4 +1,7 @@
-package ru.nto.team
+package ru.nto.team.controller
+
+import ru.nto.team.CreateRequestBody
+import ru.nto.team.service.RequestService
 
 import org.springframework.web.bind.annotation.*
 import org.springframework.http.HttpStatus
